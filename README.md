@@ -1,7 +1,8 @@
 # Student Management System
 
-A clean, modern desktop application for managing student records.  
-Built with **Python**, **PyQt5**, and **SQLite**.
+A modern desktop application for managing student records, built with Python, PyQt5 and SQLite. It lets you add, edit, delete and search students through a clean sidebar interface, and shows live statistics on a dashboard. All data is stored locally in a SQLite database, so there is nothing to configure.
+
+Made as a learning project to practice GUI development and database handling in Python.
 
 ![Python](https://img.shields.io/badge/Python-3.8%2B-blue)
 ![PyQt5](https://img.shields.io/badge/PyQt5-5.15-green)
@@ -133,4 +134,6 @@ MIT License – feel free to use, modify and distribute.
 ## Author
 
 Created as a professional desktop application example using Python + PyQt5.
+
+Made by Isra Jrad
 ```
