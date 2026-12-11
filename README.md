@@ -61,21 +61,13 @@ pip install -r requirements.txt
 ---
 
 ## How to Run
+1. Install Python 3.8+ from python.org (tick "Add Python to PATH")
+2. Download this repo (Code → Download ZIP) and extract it
+3. Open a terminal in the folder and run:
 
-```bash
-# Clone the repository
-git clone https://github.com/YOUR_USERNAME/student-management-system.git
-cd student-management-system
-
-# Install dependencies
 pip install -r requirements.txt
-
-# Launch the application
+python seed_data.py   (optional: sample data)
 python main.py
-```
-
-The SQLite database (`students.db`) is created automatically in the project folder on first launch.
-
 ---
 
 ## Usage Guide
