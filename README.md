@@ -128,4 +128,3 @@ MIT License – feel free to use, modify and distribute.
 Created as a professional desktop application example using Python + PyQt5.
 
 Made by Isra Jrad
-```
