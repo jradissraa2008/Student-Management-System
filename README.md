@@ -1,0 +1,135 @@
+# Student Management System
+
+A clean, modern desktop application for managing student records.  
+Built with **Python**, **PyQt5**, and **SQLite**.
+
+![Python](https://img.shields.io/badge/Python-3.8%2B-blue)
+![PyQt5](https://img.shields.io/badge/PyQt5-5.15-green)
+![SQLite](https://img.shields.io/badge/SQLite-3-lightgrey)
+![License](https://img.shields.io/badge/License-MIT-yellow)
+
+---
+
+## Features
+
+- **Dashboard** – Live statistics (total, active, inactive, graduated students) + program overview
+- **Add Student** – Modal form with validation
+- **View All Students** – Clean searchable table
+- **Edit / Delete** – Full CRUD with confirmation dialogs
+- **Search** – Instant search by Student ID, name, email or program
+- **Input Validation** – Required fields, unique Student ID
+- **Modern UI** – Sidebar navigation, card-based dashboard, professional styling
+- **SQLite Database** – Lightweight, zero-configuration local storage
+
+---
+
+## Screenshots
+
+| Dashboard | Students List | Add / Edit Form |
+|-----------|---------------|-----------------|
+| Statistics cards & overview | Searchable table with status colors | Clean modal form |
+
+---
+
+## Project Structure
+
+```
+student_management_system/
+├── main.py                 # Application entry point
+├── main_window.py          # Main window + forms + logic
+├── database.py             # SQLite database layer
+├── styles/
+│   └── style.qss           # Modern QSS stylesheet
+├── requirements.txt
+├── README.md
+└── students.db             # Created automatically on first run
+```
+
+---
+
+## Requirements
+
+- Python 3.8 or higher
+- PyQt5
+
+```bash
+pip install -r requirements.txt
+```
+
+---
+
+## How to Run
+
+```bash
+# Clone the repository
+git clone https://github.com/YOUR_USERNAME/student-management-system.git
+cd student-management-system
+
+# Install dependencies
+pip install -r requirements.txt
+
+# Launch the application
+python main.py
+```
+
+The SQLite database (`students.db`) is created automatically in the project folder on first launch.
+
+---
+
+## Usage Guide
+
+1. **Dashboard**  
+   View total students and status breakdown at a glance.
+
+2. **All Students**  
+   - Browse the full list  
+   - Use the search box (top-right) to filter by name or ID  
+   - Select a row → **Edit** or **Delete**  
+   - Double-click a row to edit quickly
+
+3. **Add Student**  
+   Click the sidebar button or the “＋ Add Student” toolbar button.  
+   Fill the form (fields marked * are required) and save.
+
+---
+
+## Database Schema
+
+| Column           | Type      | Notes                          |
+|------------------|-----------|--------------------------------|
+| id               | INTEGER   | Primary key (auto)             |
+| student_id       | TEXT      | Unique business ID             |
+| first_name       | TEXT      | Required                       |
+| last_name        | TEXT      | Required                       |
+| email            | TEXT      | Optional                       |
+| phone            | TEXT      | Optional                       |
+| date_of_birth    | TEXT      | YYYY-MM-DD                     |
+| gender           | TEXT      | Male / Female / Other          |
+| address          | TEXT      | Optional                       |
+| enrollment_date  | TEXT      | YYYY-MM-DD                     |
+| program          | TEXT      | e.g. Computer Science          |
+| year_level       | INTEGER   | 1–6                            |
+| status           | TEXT      | Active / Inactive / Graduated / Suspended |
+| created_at       | TIMESTAMP | Auto                           |
+| updated_at       | TIMESTAMP | Auto on update                 |
+
+---
+
+## Customization
+
+- **Colors & fonts** → edit `styles/style.qss`
+- **New fields** → update `database.py` + the form in `main_window.py`
+- **Qt Designer** → You can redesign the UI in Qt Designer and load `.ui` files with `uic.loadUi()` if preferred.
+
+---
+
+## License
+
+MIT License – feel free to use, modify and distribute.
+
+---
+
+## Author
+
+Created as a professional desktop application example using Python + PyQt5.
+```
