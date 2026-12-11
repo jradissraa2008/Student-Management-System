@@ -26,7 +26,8 @@ Built with **Python**, **PyQt5**, and **SQLite**.
 ## Screenshots
 
 | Dashboard | Students List | Add / Edit Form |
-|-----------|---------------|-----------------|
+|---|---|---|
+| <img width="663" height="436" alt="dashboard" src="https://github.com/user-attachments/assets/6f97fd16-55af-45f8-81de-00b2264482df" /> | <img width="658" height="440" alt="all student" src="https://github.com/user-attachments/assets/5c34db20-e33b-4f4d-be77-a048e54b9330" /> | <img width="659" height="439" alt="add students" src="https://github.com/user-attachments/assets/c31c2f8f-437f-4b9c-b26a-aaf98094fc7e" /> |
 | Statistics cards & overview | Searchable table with status colors | Clean modal form |
 
 ---
